@@ -1,0 +1,4 @@
+version,questions,execution_accuracy_%,failed_queries_%
+simple_schema,200,69.5,9.5
+full_schema,200,75.5,4.5
+self_correcting,200,78.5,0.0
